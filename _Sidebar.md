@@ -32,9 +32,7 @@
 
 ***
 
-* [**Diagrama de atividades**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-componentes)
-
-***
+* [**Diagrama de atividades**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-atividades---Opera%C3%A7%C3%A3o-completa)
 
 ***
 
