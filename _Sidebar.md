@@ -2,44 +2,44 @@
 
 ***
 
-* [**Diagrama de casos de uso**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-casos-de-uso)
+* 📝 [**Diagrama de casos de uso**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-casos-de-uso)
 
 ***
 
-* [**UC01 | Chamar elevador**](https://github.com/hugolinhareso/elevadores-uml/wiki/UC01---Chamar-Elevador)
+* 👤[**UC01 | Chamar elevador**](https://github.com/hugolinhareso/elevadores-uml/wiki/UC01---Chamar-Elevador)
 
-* [**UC02 | Gerenciar usuários**](https://github.com/hugolinhareso/elevadores-uml/wiki/UC02---Gerenciar-Usu%C3%A1rios)
+* 👤[**UC02 | Gerenciar usuários**](https://github.com/hugolinhareso/elevadores-uml/wiki/UC02---Gerenciar-Usu%C3%A1rios)
 
-* [**UC03 | Acionar emergência**](https://github.com/hugolinhareso/elevadores-uml/wiki/UC03---Acionar-emerg%C3%AAncia)
+* 👤[**UC03 | Acionar emergência**](https://github.com/hugolinhareso/elevadores-uml/wiki/UC03---Acionar-emerg%C3%AAncia)
 
-* [**UC04 | Interagir com o painel**](https://github.com/hugolinhareso/elevadores-uml/wiki/UC04---Interagir-com-o-painel)
+* 👤[**UC04 | Interagir com o painel**](https://github.com/hugolinhareso/elevadores-uml/wiki/UC04---Interagir-com-o-painel)
 
-* [**UC05 | Acionar modo de incêndio**](https://github.com/hugolinhareso/elevadores-uml/wiki/UC05---Acionar-modo-de-inc%C3%AAndio)
-
-***
-
-* [**Estados | Elevador**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados---Elevador)
-
-* [**Estados | Logs**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados---Logs)
-
-* [**Estados | Sala de controle**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados---Sala-de-controle)
-
-* [**Estados | Usuário**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados----Usu%C3%A1rio)
-
-* [**Estados | Usuário de controle**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados---Usu%C3%A1rio-de-controle)
-
-* [**Estados | Usuário master**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados---Usu%C3%A1rio-master)
+* 👤[**UC05 | Acionar modo de incêndio**](https://github.com/hugolinhareso/elevadores-uml/wiki/UC05---Acionar-modo-de-inc%C3%AAndio)
 
 ***
 
-* [**Diagrama de atividades**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-atividades---Opera%C3%A7%C3%A3o-completa)
+* 👨🏻‍🏫 [**Estados | Elevador**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados---Elevador)
+
+* 👨🏻‍🏫 [**Estados | Logs**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados---Logs)
+
+* 👨🏻‍🏫 [**Estados | Sala de controle**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados---Sala-de-controle)
+
+* 👨🏻‍🏫 [**Estados | Usuário**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados----Usu%C3%A1rio)
+
+* 👨🏻‍🏫 [**Estados | Usuário de controle**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados---Usu%C3%A1rio-de-controle)
+
+* 👨🏻‍🏫 [**Estados | Usuário master**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados---Usu%C3%A1rio-master)
 
 ***
 
-* [**Diagrama de componentes**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-componentes)
+* 👩🏻‍💻 [**Diagrama de atividades**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-atividades---Opera%C3%A7%C3%A3o-completa)
 
 ***
 
-* [**Diagrama de implantação**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-implanta%C3%A7%C3%A3o)
+* 🔗 [**Diagrama de componentes**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-componentes)
+
+***
+
+* 🛠 [**Diagrama de implantação**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-implanta%C3%A7%C3%A3o)
 
 ***
