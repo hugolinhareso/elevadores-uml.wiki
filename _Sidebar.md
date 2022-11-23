@@ -31,3 +31,7 @@
 * [**Estados | Usuário master**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados---Usu%C3%A1rio-master)
 
 ***
+
+* [**Diagrama de implantação**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-implanta%C3%A7%C3%A3o)
+
+***
