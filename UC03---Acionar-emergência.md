@@ -1,0 +1,1 @@
+![](https://github.com/hugolinhareso/elevadores-uml/blob/main/images/UC03_acionar_emergencia.png)
