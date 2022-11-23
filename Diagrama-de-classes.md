@@ -1,0 +1,1 @@
+![](https://github.com/hugolinhareso/elevadores-uml/blob/main/images/diagrama_de_classes.png)
