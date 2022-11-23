@@ -1,0 +1,1 @@
+![](https://github.com/hugolinhareso/elevadores-uml/blob/main/images/UC04_interagir_painel.png)
