@@ -1,1 +1,5 @@
-Bem-vindo a wiki Elevadores UML do projeto 02 da disciplina de MODELAGEM DE SOFTWARE ORIENTADO A OBJETOS!
+Projeto de Modelagem de Software Orientado a Objetos
+
+## Integrantes
+- Hugo Linhares Oliveira - RA: 22.120.046-2
+- Thales de Oliveira Lacerda - RA: 22.120.056-1
