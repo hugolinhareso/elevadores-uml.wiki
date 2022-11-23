@@ -26,7 +26,7 @@
 
 * 👨🏻‍🏫 [**Estados | Usuário**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados----Usu%C3%A1rio)
 
-* 👨🏻‍🏫 [**Estados | Usuário de controle**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados---Usu%C3%A1rio-de-controle)
+* 👨🏻‍🏫 [**Estados | Usuário Controlador**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados---Usu%C3%A1rio-Controlador)
 
 * 👨🏻‍🏫 [**Estados | Usuário master**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-estados---Usu%C3%A1rio-master)
 
