@@ -6,6 +6,10 @@
 
 ***
 
+* 🗒 [**Diagrama de classes**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-classes)
+
+***
+
 * 🏷️ [**Especificação | UC01**](https://github.com/hugolinhareso/elevadores-uml/wiki/Especifica%C3%A7%C3%A3o-UC01)
 * 🏷️ [**Especificação | UC02**](https://github.com/hugolinhareso/elevadores-uml/wiki/Especifica%C3%A7%C3%A3o-UC02)
 * 🏷️ [**Especificação | UC03**](https://github.com/hugolinhareso/elevadores-uml/wiki/Especifica%C3%A7%C3%A3o-UC03)
