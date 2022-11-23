@@ -1,5 +1,3 @@
-# elevadores-uml
-
 Projeto de Modelagem de Software Orientado a Objetos
 
 ## Integrantes
