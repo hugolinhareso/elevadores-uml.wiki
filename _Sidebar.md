@@ -32,6 +32,10 @@
 
 ***
 
+* [**Diagrama de componentes**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-componentes)
+
+***
+
 * [**Diagrama de implantação**](https://github.com/hugolinhareso/elevadores-uml/wiki/Diagrama-de-implanta%C3%A7%C3%A3o)
 
 ***
