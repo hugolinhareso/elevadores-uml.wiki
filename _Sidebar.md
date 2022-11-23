@@ -6,6 +6,14 @@
 
 ***
 
+* 🏷️ [**Especificação | UC01**](https://github.com/hugolinhareso/elevadores-uml/wiki/Especifica%C3%A7%C3%A3o-UC01)
+* 🏷️ [**Especificação | UC02**](https://github.com/hugolinhareso/elevadores-uml/wiki/Especifica%C3%A7%C3%A3o-UC02)
+* 🏷️ [**Especificação | UC03**](https://github.com/hugolinhareso/elevadores-uml/wiki/Especifica%C3%A7%C3%A3o-UC03)
+* 🏷️ [**Especificação | UC04**](https://github.com/hugolinhareso/elevadores-uml/wiki/Especifica%C3%A7%C3%A3o-UC04)
+* 🏷️ [**Especificação | UC05**](https://github.com/hugolinhareso/elevadores-uml/wiki/Especifica%C3%A7%C3%A3o-UC05)
+
+***
+
 * 👤[**UC01 | Chamar elevador**](https://github.com/hugolinhareso/elevadores-uml/wiki/UC01---Chamar-Elevador)
 
 * 👤[**UC02 | Gerenciar usuários**](https://github.com/hugolinhareso/elevadores-uml/wiki/UC02---Gerenciar-Usu%C3%A1rios)
